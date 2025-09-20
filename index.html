@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Satvik Hemant Gupta | Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress-container">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <header class="nav">
+    <div class="brand">Satvik Hemant Gupta</div>
+    <nav class="links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <h1>Hi, I'm Satvik Hemant Gupta</h1>
+      <p>Developer building minimal, modern, dark-themed experiences.</p>
+      <a href="#projects" class="cta">View Projects</a>
+    </section>
+
+    <section id="about" class="section reveal">
+      <h2>About Me</h2>
+      <p>I craft performant web interfaces with a focus on usability and polish. This site uses a dark, modern theme with subtle motions and highlights.</p>
+    </section>
+
+    <section id="skills" class="section reveal">
+      <h2>Skills</h2>
+      <ul class="tags skills-list">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>React</li>
+        <li>UI/UX</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="section reveal">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Typewriter UI</h3>
+          <p>A tactile typing interface inspired by classic machines, built for focus.</p>
+          <a class="btn" href="#">Open</a>
+        </article>
+        <article class="card">
+          <h3>Minimal To-Do</h3>
+          <p>A distraction-free task list with smooth interactions and shortcuts.</p>
+          <a class="btn" href="#">Open</a>
+        </article>
+        <article class="card">
+          <h3>Gallery</h3>
+          <p>An immersive image grid with lightbox and filters.</p>
+          <a class="btn" href="#">Open</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="resume" class="section reveal center-text">
+      <h2>Resume</h2>
+      <p>Want to know more about my experience? Download my resume or connect with me directly.</p>
+      <a class="btn large" href="#">Hire Me</a>
+    </section>
+
+    <section id="contact" class="section reveal center-text">
+      <h2>Contact</h2>
+      <form class="form" onsubmit="event.preventDefault();alert('Message Sent!');">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Message" rows="4" required></textarea>
+        <button type="submit" class="btn large">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>© 2025 Satvik Hemant Gupta. All rights reserved.</p>
+  </footer>
+
+  <button id="topBtn" class="top-btn">↑ Top</button>
+  <script src="script.js"></script>
+</body>
+</html>
